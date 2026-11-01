@@ -6,7 +6,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 
 | Day | Date | Topic | Upstream | Done | Clash |
 |----:|------|-------|----------|:----:|-------|
-| 1 | 1 Nov | [Introduction](day01-introduction/NOTES.md) | `01_Day_Introduction` | [ ] |  |
+| 1 | 1 Nov | [Introduction](day01-introduction/NOTES.md) | `01_Day_Introduction` | [x] |  |
 | 2 | 2 Nov | [Variables & builtin functions](day02-variables-builtin-functions/NOTES.md) | `02_Day_Variables_builtin_functions` | [ ] |  |
 | 3 | 3 Nov | [Operators](day03-operators/NOTES.md) | `03_Day_Operators` | [ ] |  |
 | 4 | 4 Nov | [Strings](day04-strings/NOTES.md) | `04_Day_Strings` | [ ] |  |
