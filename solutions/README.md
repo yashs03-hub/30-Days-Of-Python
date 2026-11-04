@@ -9,7 +9,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 1 | 1 Nov | [Introduction](day01-introduction/NOTES.md) | `01_Day_Introduction` | [x] |  |
 | 2 | 2 Nov | [Variables & builtin functions](day02-variables-builtin-functions/NOTES.md) | `02_Day_Variables_builtin_functions` | [x] |  |
 | 3 | 3 Nov | [Operators](day03-operators/NOTES.md) | `03_Day_Operators` | [x] |  |
-| 4 | 4 Nov | [Strings](day04-strings/NOTES.md) | `04_Day_Strings` | [ ] |  |
+| 4 | 4 Nov | [Strings](day04-strings/NOTES.md) | `04_Day_Strings` | [x] |  |
 | 5 | 5 Nov | [Lists](day05-lists/NOTES.md) | `05_Day_Lists` | [ ] |  |
 | 6 | 6 Nov | [Tuples](day06-tuples/NOTES.md) | `06_Day_Tuples` | [ ] | Edinburgh, BSSH (05:52 out / 20:57 back) |
 | 7 | 7 Nov | [Sets](day07-sets/NOTES.md) | `07_Day_Sets` | [ ] |  |
