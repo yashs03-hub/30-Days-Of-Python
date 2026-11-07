@@ -12,7 +12,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 4 | 4 Nov | [Strings](day04-strings/NOTES.md) | `04_Day_Strings` | [x] |  |
 | 5 | 5 Nov | [Lists](day05-lists/NOTES.md) | `05_Day_Lists` | [x] |  |
 | 6 | 6 Nov | [Tuples](day06-tuples/NOTES.md) | `06_Day_Tuples` | [x] | Edinburgh, BSSH (05:52 out / 20:57 back) |
-| 7 | 7 Nov | [Sets](day07-sets/NOTES.md) | `07_Day_Sets` | [ ] |  |
+| 7 | 7 Nov | [Sets](day07-sets/NOTES.md) | `07_Day_Sets` | [x] |  |
 | 8 | 8 Nov | [Dictionaries](day08-dictionaries/NOTES.md) | `08_Day_Dictionaries` | [ ] |  |
 | 9 | 9 Nov | [Conditionals](day09-conditionals/NOTES.md) | `09_Day_Conditionals` | [ ] |  |
 | 10 | 10 Nov | [Loops](day10-loops/NOTES.md) | `10_Day_Loops` | [ ] |  |
