@@ -17,7 +17,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 9 | 9 Nov | [Conditionals](day09-conditionals/NOTES.md) | `09_Day_Conditionals` | [x] |  |
 | 10 | 10 Nov | [Loops](day10-loops/NOTES.md) | `10_Day_Loops` | [x] |  |
 | 11 | 11 Nov | [Functions](day11-functions/NOTES.md) | `11_Day_Functions` | [x] |  |
-| 12 | 12 Nov | [Modules](day12-modules/NOTES.md) | `12_Day_Modules` | [ ] |  |
+| 12 | 12 Nov | [Modules](day12-modules/NOTES.md) | `12_Day_Modules` | [x] |  |
 | 13 | 13 Nov | [List comprehension](day13-list-comprehension/NOTES.md) | `13_Day_List_comprehension` | [ ] | London, Percivall Pott (05:13 train, 08:30-17:00) |
 | 14 | 14 Nov | [Higher order functions](day14-higher-order-functions/NOTES.md) | `14_Day_Higher_order_functions` | [ ] |  |
 | 15 | 15 Nov | [Python type errors](day15-python-type-errors/NOTES.md) | `15_Day_Python_type_errors` | [ ] |  |
