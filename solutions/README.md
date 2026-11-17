@@ -22,7 +22,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 14 | 14 Nov | [Higher order functions](day14-higher-order-functions/NOTES.md) | `14_Day_Higher_order_functions` | [x] |  |
 | 15 | 15 Nov | [Python type errors](day15-python-type-errors/NOTES.md) | `15_Day_Python_type_errors` | [x] |  |
 | 16 | 16 Nov | [Python date time](day16-python-date-time/NOTES.md) | `16_Day_Python_date_time` | [x] |  |
-| 17 | 17 Nov | [Exception handling](day17-exception-handling/NOTES.md) | `17_Day_Exception_handling` | [ ] |  |
+| 17 | 17 Nov | [Exception handling](day17-exception-handling/NOTES.md) | `17_Day_Exception_handling` | [x] |  |
 | 18 | 18 Nov | [Regular expressions](day18-regular-expressions/NOTES.md) | `18_Day_Regular_expressions` | [ ] |  |
 | 19 | 19 Nov | [File handling](day19-file-handling/NOTES.md) | `19_Day_File_handling` | [ ] |  |
 | 20 | 20 Nov | [Python package manager](day20-python-package-manager/NOTES.md) | `20_Day_Python_package_manager` | [ ] |  |
