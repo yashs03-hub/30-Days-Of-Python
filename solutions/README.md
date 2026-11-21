@@ -26,7 +26,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 18 | 18 Nov | [Regular expressions](day18-regular-expressions/NOTES.md) | `18_Day_Regular_expressions` | [x] |  |
 | 19 | 19 Nov | [File handling](day19-file-handling/NOTES.md) | `19_Day_File_handling` | [x] |  |
 | 20 | 20 Nov | [Python package manager](day20-python-package-manager/NOTES.md) | `20_Day_Python_package_manager` | [x] |  |
-| 21 | 21 Nov | [Classes and objects](day21-classes-and-objects/NOTES.md) | `21_Day_Classes_and_objects` | [ ] |  |
+| 21 | 21 Nov | [Classes and objects](day21-classes-and-objects/NOTES.md) | `21_Day_Classes_and_objects` | [x] |  |
 | 22 | 22 Nov | [Web scraping](day22-web-scraping/NOTES.md) | `22_Day_Web_scraping` | [ ] |  |
 | 23 | 23 Nov | [Virtual environment](day23-virtual-environment/NOTES.md) | `23_Day_Virtual_environment` | [ ] |  |
 | 24 | 24 Nov | [Statistics](day24-statistics/NOTES.md) | `24_Day_Statistics` | [ ] |  |
