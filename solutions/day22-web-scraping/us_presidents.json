@@ -1,0 +1,746 @@
+[
+  {
+    "no": 1,
+    "name": "George Washington",
+    "birth_death": "1732–1799",
+    "term": "April 30, 1789 – March 4, 1797",
+    "party": [
+      "Unaffiliated"
+    ],
+    "elections": [
+      "1788–89",
+      "1792"
+    ],
+    "vice_presidents": [
+      "John Adams"
+    ]
+  },
+  {
+    "no": 2,
+    "name": "John Adams",
+    "birth_death": "1735–1826",
+    "term": "March 4, 1797 – March 4, 1801",
+    "party": [
+      "Federalist"
+    ],
+    "elections": [
+      "1796"
+    ],
+    "vice_presidents": [
+      "Thomas Jefferson"
+    ]
+  },
+  {
+    "no": 3,
+    "name": "Thomas Jefferson",
+    "birth_death": "1743–1826",
+    "term": "March 4, 1801 – March 4, 1809",
+    "party": [
+      "Democratic-Republican"
+    ],
+    "elections": [
+      "1800",
+      "1804"
+    ],
+    "vice_presidents": [
+      "Aaron Burr",
+      "George Clinton"
+    ]
+  },
+  {
+    "no": 4,
+    "name": "James Madison",
+    "birth_death": "1751–1836",
+    "term": "March 4, 1809 – March 4, 1817",
+    "party": [
+      "Democratic-Republican"
+    ],
+    "elections": [
+      "1808",
+      "1812"
+    ],
+    "vice_presidents": [
+      "George Clinton",
+      "Vacant after April 20, 1812",
+      "Elbridge Gerry",
+      "Vacant after November 23, 1814"
+    ]
+  },
+  {
+    "no": 5,
+    "name": "James Monroe",
+    "birth_death": "1758–1831",
+    "term": "March 4, 1817 – March 4, 1825",
+    "party": [
+      "Democratic-Republican"
+    ],
+    "elections": [
+      "1816",
+      "1820"
+    ],
+    "vice_presidents": [
+      "Daniel D. Tompkins"
+    ]
+  },
+  {
+    "no": 6,
+    "name": "John Quincy Adams",
+    "birth_death": "1767–1848",
+    "term": "March 4, 1825 – March 4, 1829",
+    "party": [
+      "Democratic-Republican",
+      "National Republican"
+    ],
+    "elections": [
+      "1824"
+    ],
+    "vice_presidents": [
+      "John C. Calhoun"
+    ]
+  },
+  {
+    "no": 7,
+    "name": "Andrew Jackson",
+    "birth_death": "1767–1845",
+    "term": "March 4, 1829 – March 4, 1837",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1828",
+      "1832"
+    ],
+    "vice_presidents": [
+      "John C. Calhoun",
+      "Vacant after December 28, 1832",
+      "Martin Van Buren"
+    ]
+  },
+  {
+    "no": 8,
+    "name": "Martin Van Buren",
+    "birth_death": "1782–1862",
+    "term": "March 4, 1837 – March 4, 1841",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1836"
+    ],
+    "vice_presidents": [
+      "Richard Mentor Johnson"
+    ]
+  },
+  {
+    "no": 9,
+    "name": "William Henry Harrison",
+    "birth_death": "1773–1841",
+    "term": "March 4, 1841 – April 4, 1841",
+    "party": [
+      "Whig"
+    ],
+    "elections": [
+      "1840"
+    ],
+    "vice_presidents": [
+      "John Tyler"
+    ]
+  },
+  {
+    "no": 10,
+    "name": "John Tyler",
+    "birth_death": "1790–1862",
+    "term": "April 4, 1841 – March 4, 1845",
+    "party": [
+      "Whig",
+      "Unaffiliated"
+    ],
+    "elections": [],
+    "vice_presidents": [
+      "Vacant throughout presidency"
+    ]
+  },
+  {
+    "no": 11,
+    "name": "James K. Polk",
+    "birth_death": "1795–1849",
+    "term": "March 4, 1845 – March 4, 1849",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1844"
+    ],
+    "vice_presidents": [
+      "George M. Dallas"
+    ]
+  },
+  {
+    "no": 12,
+    "name": "Zachary Taylor",
+    "birth_death": "1784–1850",
+    "term": "March 4, 1849 – July 9, 1850",
+    "party": [
+      "Whig"
+    ],
+    "elections": [
+      "1848"
+    ],
+    "vice_presidents": [
+      "Millard Fillmore"
+    ]
+  },
+  {
+    "no": 13,
+    "name": "Millard Fillmore",
+    "birth_death": "1800–1874",
+    "term": "July 9, 1850 – March 4, 1853",
+    "party": [
+      "Whig"
+    ],
+    "elections": [],
+    "vice_presidents": [
+      "Vacant throughout presidency"
+    ]
+  },
+  {
+    "no": 14,
+    "name": "Franklin Pierce",
+    "birth_death": "1804–1869",
+    "term": "March 4, 1853 – March 4, 1857",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1852"
+    ],
+    "vice_presidents": [
+      "William R. King",
+      "Vacant after April 18, 1853"
+    ]
+  },
+  {
+    "no": 15,
+    "name": "James Buchanan",
+    "birth_death": "1791–1868",
+    "term": "March 4, 1857 – March 4, 1861",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1856"
+    ],
+    "vice_presidents": [
+      "John C. Breckinridge"
+    ]
+  },
+  {
+    "no": 16,
+    "name": "Abraham Lincoln",
+    "birth_death": "1809–1865",
+    "term": "March 4, 1861 – April 15, 1865",
+    "party": [
+      "Republican",
+      "National Union"
+    ],
+    "elections": [
+      "1860",
+      "1864"
+    ],
+    "vice_presidents": [
+      "Hannibal Hamlin",
+      "Andrew Johnson"
+    ]
+  },
+  {
+    "no": 17,
+    "name": "Andrew Johnson",
+    "birth_death": "1808–1875",
+    "term": "April 15, 1865 – March 4, 1869",
+    "party": [
+      "National Union",
+      "Democratic"
+    ],
+    "elections": [],
+    "vice_presidents": [
+      "Vacant throughout presidency"
+    ]
+  },
+  {
+    "no": 18,
+    "name": "Ulysses S. Grant",
+    "birth_death": "1822–1885",
+    "term": "March 4, 1869 – March 4, 1877",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1868",
+      "1872"
+    ],
+    "vice_presidents": [
+      "Schuyler Colfax",
+      "Henry Wilson",
+      "Vacant after November 22, 1875"
+    ]
+  },
+  {
+    "no": 19,
+    "name": "Rutherford B. Hayes",
+    "birth_death": "1822–1893",
+    "term": "March 4, 1877 – March 4, 1881",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1876"
+    ],
+    "vice_presidents": [
+      "William A. Wheeler"
+    ]
+  },
+  {
+    "no": 20,
+    "name": "James A. Garfield",
+    "birth_death": "1831–1881",
+    "term": "March 4, 1881 – September 19, 1881",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1880"
+    ],
+    "vice_presidents": [
+      "Chester A. Arthur"
+    ]
+  },
+  {
+    "no": 21,
+    "name": "Chester A. Arthur",
+    "birth_death": "1829–1886",
+    "term": "September 19, 1881 – March 4, 1885",
+    "party": [
+      "Republican"
+    ],
+    "elections": [],
+    "vice_presidents": [
+      "Vacant throughout presidency"
+    ]
+  },
+  {
+    "no": 22,
+    "name": "Grover Cleveland",
+    "birth_death": "1837–1908",
+    "term": "March 4, 1885 – March 4, 1889",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1884"
+    ],
+    "vice_presidents": [
+      "Thomas A. Hendricks",
+      "Vacant after November 25, 1885"
+    ],
+    "note": "1st term"
+  },
+  {
+    "no": 23,
+    "name": "Benjamin Harrison",
+    "birth_death": "1833–1901",
+    "term": "March 4, 1889 – March 4, 1893",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1888"
+    ],
+    "vice_presidents": [
+      "Levi P. Morton"
+    ]
+  },
+  {
+    "no": 24,
+    "name": "Grover Cleveland",
+    "birth_death": "1837–1908",
+    "term": "March 4, 1893 – March 4, 1897",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1892"
+    ],
+    "vice_presidents": [
+      "Adlai Stevenson I"
+    ],
+    "note": "2nd term"
+  },
+  {
+    "no": 25,
+    "name": "William McKinley",
+    "birth_death": "1843–1901",
+    "term": "March 4, 1897 – September 14, 1901",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1896",
+      "1900"
+    ],
+    "vice_presidents": [
+      "Garret Hobart",
+      "Vacant after November 21, 1899",
+      "Theodore Roosevelt"
+    ]
+  },
+  {
+    "no": 26,
+    "name": "Theodore Roosevelt",
+    "birth_death": "1858–1919",
+    "term": "September 14, 1901 – March 4, 1909",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1904"
+    ],
+    "vice_presidents": [
+      "Vacant through March 4, 1905",
+      "Charles W. Fairbanks"
+    ]
+  },
+  {
+    "no": 27,
+    "name": "William Howard Taft",
+    "birth_death": "1857–1930",
+    "term": "March 4, 1909 – March 4, 1913",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1908"
+    ],
+    "vice_presidents": [
+      "James S. Sherman",
+      "Vacant after October 30, 1912"
+    ]
+  },
+  {
+    "no": 28,
+    "name": "Woodrow Wilson",
+    "birth_death": "1856–1924",
+    "term": "March 4, 1913 – March 4, 1921",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1912",
+      "1916"
+    ],
+    "vice_presidents": [
+      "Thomas R. Marshall"
+    ]
+  },
+  {
+    "no": 29,
+    "name": "Warren G. Harding",
+    "birth_death": "1865–1923",
+    "term": "March 4, 1921 – August 2, 1923",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1920"
+    ],
+    "vice_presidents": [
+      "Calvin Coolidge"
+    ]
+  },
+  {
+    "no": 30,
+    "name": "Calvin Coolidge",
+    "birth_death": "1872–1933",
+    "term": "August 2, 1923 – March 4, 1929",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1924"
+    ],
+    "vice_presidents": [
+      "Vacant through March 4, 1925",
+      "Charles G. Dawes"
+    ]
+  },
+  {
+    "no": 31,
+    "name": "Herbert Hoover",
+    "birth_death": "1874–1964",
+    "term": "March 4, 1929 – March 4, 1933",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1928"
+    ],
+    "vice_presidents": [
+      "Charles Curtis"
+    ]
+  },
+  {
+    "no": 32,
+    "name": "Franklin D. Roosevelt",
+    "birth_death": "1882–1945",
+    "term": "March 4, 1933 – April 12, 1945",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1932",
+      "1936",
+      "1940",
+      "1944"
+    ],
+    "vice_presidents": [
+      "John Nance Garner",
+      "Henry A. Wallace",
+      "Harry S. Truman"
+    ]
+  },
+  {
+    "no": 33,
+    "name": "Harry S. Truman",
+    "birth_death": "1884–1972",
+    "term": "April 12, 1945 – January 20, 1953",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1948"
+    ],
+    "vice_presidents": [
+      "Vacant through January 20, 1949",
+      "Alben W. Barkley"
+    ]
+  },
+  {
+    "no": 34,
+    "name": "Dwight D. Eisenhower",
+    "birth_death": "1890–1969",
+    "term": "January 20, 1953 – January 20, 1961",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1952",
+      "1956"
+    ],
+    "vice_presidents": [
+      "Richard Nixon"
+    ]
+  },
+  {
+    "no": 35,
+    "name": "John F. Kennedy",
+    "birth_death": "1917–1963",
+    "term": "January 20, 1961 – November 22, 1963",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1960"
+    ],
+    "vice_presidents": [
+      "Lyndon B. Johnson"
+    ]
+  },
+  {
+    "no": 36,
+    "name": "Lyndon B. Johnson",
+    "birth_death": "1908–1973",
+    "term": "November 22, 1963 – January 20, 1969",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1964"
+    ],
+    "vice_presidents": [
+      "Vacant through January 20, 1965",
+      "Hubert Humphrey"
+    ]
+  },
+  {
+    "no": 37,
+    "name": "Richard Nixon",
+    "birth_death": "1913–1994",
+    "term": "January 20, 1969 – August 9, 1974",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1968",
+      "1972"
+    ],
+    "vice_presidents": [
+      "Spiro Agnew",
+      "Vacant: October 10 – December 6, 1973",
+      "Gerald Ford"
+    ]
+  },
+  {
+    "no": 38,
+    "name": "Gerald Ford",
+    "birth_death": "1913–2006",
+    "term": "August 9, 1974 – January 20, 1977",
+    "party": [
+      "Republican"
+    ],
+    "elections": [],
+    "vice_presidents": [
+      "Vacant through December 19, 1974",
+      "Nelson Rockefeller"
+    ]
+  },
+  {
+    "no": 39,
+    "name": "Jimmy Carter",
+    "birth_death": "1924–2024",
+    "term": "January 20, 1977 – January 20, 1981",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1976"
+    ],
+    "vice_presidents": [
+      "Walter Mondale"
+    ]
+  },
+  {
+    "no": 40,
+    "name": "Ronald Reagan",
+    "birth_death": "1911–2004",
+    "term": "January 20, 1981 – January 20, 1989",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1980",
+      "1984"
+    ],
+    "vice_presidents": [
+      "George H. W. Bush"
+    ]
+  },
+  {
+    "no": 41,
+    "name": "George H. W. Bush",
+    "birth_death": "1924–2018",
+    "term": "January 20, 1989 – January 20, 1993",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "1988"
+    ],
+    "vice_presidents": [
+      "Dan Quayle"
+    ]
+  },
+  {
+    "no": 42,
+    "name": "Bill Clinton",
+    "birth_death": "b. 1946",
+    "term": "January 20, 1993 – January 20, 2001",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "1992",
+      "1996"
+    ],
+    "vice_presidents": [
+      "Al Gore"
+    ]
+  },
+  {
+    "no": 43,
+    "name": "George W. Bush",
+    "birth_death": "b. 1946",
+    "term": "January 20, 2001 – January 20, 2009",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "2000",
+      "2004"
+    ],
+    "vice_presidents": [
+      "Dick Cheney"
+    ]
+  },
+  {
+    "no": 44,
+    "name": "Barack Obama",
+    "birth_death": "b. 1961",
+    "term": "January 20, 2009 – January 20, 2017",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "2008",
+      "2012"
+    ],
+    "vice_presidents": [
+      "Joe Biden"
+    ]
+  },
+  {
+    "no": 45,
+    "name": "Donald Trump",
+    "birth_death": "b. 1946",
+    "term": "January 20, 2017 – January 20, 2021",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "2016"
+    ],
+    "vice_presidents": [
+      "Mike Pence"
+    ],
+    "note": "1st term"
+  },
+  {
+    "no": 46,
+    "name": "Joe Biden",
+    "birth_death": "b. 1942",
+    "term": "January 20, 2021 – January 20, 2025",
+    "party": [
+      "Democratic"
+    ],
+    "elections": [
+      "2020"
+    ],
+    "vice_presidents": [
+      "Kamala Harris"
+    ]
+  },
+  {
+    "no": 47,
+    "name": "Donald Trump",
+    "birth_death": "b. 1946",
+    "term": "January 20, 2025 – Incumbent",
+    "party": [
+      "Republican"
+    ],
+    "elections": [
+      "2024"
+    ],
+    "vice_presidents": [
+      "JD Vance"
+    ],
+    "note": "2nd term"
+  }
+]

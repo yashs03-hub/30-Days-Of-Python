@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Research Expenditures",
+    "value": "641",
+    "prefix": "$",
+    "suffix": "M",
+    "display_value": "$641M"
+  },
+  {
+    "label": "Study Abroad Programs",
+    "value": "170",
+    "prefix": "",
+    "suffix": "+",
+    "display_value": "170+"
+  },
+  {
+    "label": "Sponsored Research Awards",
+    "value": "574",
+    "prefix": "$",
+    "suffix": "M",
+    "display_value": "$574M"
+  },
+  {
+    "label": "Classrooms",
+    "value": "848",
+    "prefix": "",
+    "suffix": "",
+    "display_value": "848"
+  },
+  {
+    "label": "Buildings",
+    "value": "345",
+    "prefix": "",
+    "suffix": "",
+    "display_value": "345"
+  },
+  {
+    "label": "Laboratories",
+    "value": "1,547",
+    "prefix": "",
+    "suffix": "",
+    "display_value": "1,547"
+  },
+  {
+    "label": "Libraries",
+    "value": "13",
+    "prefix": "",
+    "suffix": "",
+    "display_value": "13"
+  },
+  {
+    "label": "Campus Area (acres)",
+    "value": "141",
+    "prefix": "",
+    "suffix": "",
+    "display_value": "141"
+  }
+]
