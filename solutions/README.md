@@ -31,7 +31,7 @@ Course material lives in this repo's top-level day folders (forked from [Asabene
 | 23 | 23 Nov | [Virtual environment](day23-virtual-environment/NOTES.md) | `23_Day_Virtual_environment` | [x] |  |
 | 24 | 24 Nov | [Statistics](day24-statistics/NOTES.md) | `24_Day_Statistics` | [x] |  |
 | 25 | 25 Nov | [Pandas](day25-pandas/NOTES.md) | `25_Day_Pandas` | [x] |  |
-| 26 | 26 Nov | [Python web](day26-python-web/NOTES.md) | `26_Day_Python_web` | [ ] |  |
+| 26 | 26 Nov | [Python web](day26-python-web/NOTES.md) | `26_Day_Python_web` | [x] |  |
 | 27 | 27 Nov | [Python with MongoDB](day27-python-with-mongodb/NOTES.md) | `27_Day_Python_with_mongodb` | [ ] |  |
 | 28 | 28 Nov | [API](day28-api/NOTES.md) | `28_Day_API` | [ ] |  |
 | 29 | 29 Nov | [Building API](day29-building-api/NOTES.md) | `29_Day_Building_API` | [ ] |  |
